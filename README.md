@@ -1,2 +1,2 @@
-# firmware-releases-ax3000
-NEXTU ONE-R AX3000 firmware OTA releases
+# firmware-releases-ax3000kr
+AX3000KR firmware OTA releases
