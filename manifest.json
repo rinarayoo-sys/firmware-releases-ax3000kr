@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "models": {
+    "AX3000KR": {
+      "version": "1.0.25",
+      "build_date": "20261210",
+      "built_at": "2026-12-10T07:56:22Z",
+      "build_id": "764d6d7e88c84216a5d2fc88d2eb48d3",
+      "source_revision": "9764434a2f0deeb6445be575fead8061919d9640",
+      "source_dirty": false,
+      "url": "https://github.com/rinarayoo-sys/firmware-releases-ax3000kr/releases/download/v1.0.25/ax3000kr-1.0.25.bin",
+      "sha256": "23c8e25ae6fb0f37914305be4df8ea4e2c1c58e534c42da0a7bb709f5d03b626",
+      "size": 33231636,
+      "changelog": "OTA 업데이트 확인용 시험 빌드입니다.",
+      "changelog_ko": "OTA 업데이트 확인용 시험 빌드입니다.",
+      "changelog_en": "Test build for OTA availability verification."
+    }
+  }
+}
